@@ -1,0 +1,6 @@
+{
+ "Home": ["Dashboards", "Reports", "Settings", "Help"],
+ "Reports": ["Revenue overview", "Churn", "Export to CSV", "Schedule email", "Filters"],
+ "Settings": ["Integrations", "Team", "Billing"],
+ "Integrations": ["Connect Salesforce", "Connect HubSpot"]
+}

@@ -1,0 +1,10 @@
+[
+ {"action": "click", "screen": "Home", "target": "Reports"},
+ {"action": "click", "screen": "Reports", "target": "Revenue Overview"},
+ {"action": "say", "text": "You can export any chart to CSV or schedule it by email.", "features": ["Export CSV", "Schedule email"]},
+ {"action": "click", "screen": "Reports", "target": "Export CSV"},
+ {"action": "click", "screen": "Reports", "target": "Share link"},
+ {"action": "click", "screen": "Home", "target": "Integrations"},
+ {"action": "click", "screen": "Integrations", "target": "Connect Salesforce"},
+ {"action": "say", "text": "And our AI forecast predicts next quarter.", "features": ["AI Forecast"]}
+]
